@@ -1,0 +1,319 @@
+/* Main container for all services */
+.services {
+  width: 100%;
+  height: auto;
+  background-color: whitesmoke;
+}
+
+.ourService {
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-style: 600;
+  font-size: 40px;
+  color: #005f6b;
+}
+
+.tos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 371px;
+  height: 180px;
+  padding: 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.light-theme .service-card {
+  background-color: white;
+}
+
+.dark-theme .service-card {
+  background-color: #0d0c22;
+}
+
+.toggles_button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.service-card button {
+  color: black;
+  margin-top: 20px;
+  background-color: white;
+  width: 100px;
+  height: 40px;
+  border-radius: 20px;
+  border: #0d0c22 solid 1px;
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card button:hover {
+  transform: scale(1.05);
+  background-color: #f0f0f0;
+}
+
+.topic {
+  margin-top: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.texts {
+  font-size: 15px;
+  color: grey;
+  margin-top: 5px;
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.4;
+}
+
+/* service-card content */
+.icon_colour {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.icon_colour img {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 18px;
+  color: #666;
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.dark-theme .no-results {
+  color: #ccc;
+}
+
+/* Responsive Design */
+/* Large screens (1200px and up) */
+@media (min-width: 1200px) {
+  .tos {
+    justify-content: flex-start;
+  }
+
+  .service-card {
+    width: 371px;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 1024px) {
+  .tos {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .service-card {
+    width: 340px;
+    height: 170px;
+    padding: 18px;
+  }
+
+  .topic {
+    font-size: 16px;
+  }
+
+  .texts {
+    font-size: 14px;
+  }
+
+  .service-card button {
+    width: 90px;
+    height: 38px;
+    font-size: 14px;
+  }
+}
+
+/* Small screens (mobile landscape) */
+@media (max-width: 768px) {
+  .tos {
+    gap: 15px;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .service-card {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    min-height: 160px;
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .icon_colour {
+    gap: 12px;
+  }
+
+  .icon_colour img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .topic {
+    font-size: 15px;
+    margin-top: 8px;
+  }
+
+  .texts {
+    font-size: 13px;
+    margin-top: 4px;
+  }
+
+  .service-card button {
+    width: 80px;
+    height: 36px;
+    font-size: 13px;
+    margin-top: 16px;
+  }
+
+  .toggles_button {
+    margin-top: 12px;
+  }
+}
+
+/* Extra small screens (mobile portrait) */
+@media (max-width: 480px) {
+  .tos {
+    gap: 12px;
+    padding: 0 10px;
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .service-card {
+    padding: 14px;
+    border-radius: 14px;
+    min-height: 140px;
+  }
+
+  .icon_colour {
+    gap: 10px;
+  }
+
+  .icon_colour img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .topic {
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  .texts {
+    font-size: 12px;
+    margin-top: 3px;
+    line-height: 1.3;
+  }
+
+  .service-card button {
+    width: 70px;
+    height: 32px;
+    font-size: 12px;
+    margin-top: 12px;
+    border-radius: 16px;
+  }
+
+  .toggles_button {
+    margin-top: 10px;
+    gap: 8px;
+  }
+
+  .no-results {
+    padding: 30px 15px;
+    font-size: 16px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .tos {
+    gap: 10px;
+    padding: 0 8px;
+  }
+
+  .service-card {
+    padding: 12px;
+    border-radius: 12px;
+    min-height: 130px;
+  }
+
+  .icon_colour {
+    gap: 8px;
+  }
+
+  .icon_colour img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .topic {
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  .texts {
+    font-size: 11px;
+    margin-top: 2px;
+  }
+
+  .service-card button {
+    width: 65px;
+    height: 30px;
+    font-size: 11px;
+    margin-top: 10px;
+  }
+
+  .toggles_button {
+    margin-top: 8px;
+    gap: 6px;
+  }
+
+  .no-results {
+    padding: 25px 12px;
+    font-size: 15px;
+  }
+}
+
+/* Landscape orientation adjustments for mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .service-card {
+    height: 140px;
+    min-height: auto;
+  }
+
+  .toggles_button {
+    margin-top: 8px;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .icon_colour img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}

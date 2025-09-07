@@ -1,0 +1,183 @@
+/* toggle.css */
+.toggle-container {
+  margin: 12px 0 0 0;
+}
+
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 55px;
+  height: 34px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.toggle-checkbox {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-switch {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: 0.4s;
+}
+
+.toggle-switch:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+.toggle-checkbox:checked + .toggle-switch {
+  background-color: rgba(255, 68, 0, 0.838);
+}
+
+.toggle-checkbox:focus + .toggle-switch {
+  box-shadow: 0 0 1px rgba(255, 68, 0, 0.838);
+}
+
+.toggle-checkbox:checked + .toggle-switch:before {
+  transform: translateX(26px);
+}
+
+/* Responsive Design */
+/* Medium screens (tablets) */
+@media (max-width: 1024px) {
+  .toggle {
+    width: 50px;
+    height: 30px;
+  }
+
+  .toggle-switch:before {
+    height: 22px;
+    width: 22px;
+    left: 4px;
+    bottom: 4px;
+  }
+
+  .toggle-checkbox:checked + .toggle-switch:before {
+    transform: translateX(22px);
+  }
+}
+
+/* Small screens (mobile landscape) */
+@media (max-width: 768px) {
+  .toggle-container {
+    margin: 10px 0 0 0;
+  }
+
+  .toggle {
+    width: 48px;
+    height: 28px;
+  }
+
+  .toggle-switch:before {
+    height: 20px;
+    width: 20px;
+    left: 4px;
+    bottom: 4px;
+  }
+
+  .toggle-checkbox:checked + .toggle-switch:before {
+    transform: translateX(20px);
+  }
+}
+
+/* Extra small screens (mobile portrait) */
+@media (max-width: 480px) {
+  .toggle-container {
+    margin: 8px 0 0 0;
+  }
+
+  .toggle {
+    width: 44px;
+    height: 26px;
+  }
+
+  .toggle-switch:before {
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 4px;
+  }
+
+  .toggle-checkbox:checked + .toggle-switch:before {
+    transform: translateX(18px);
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .toggle-container {
+    margin: 6px 0 0 0;
+  }
+
+  .toggle {
+    width: 40px;
+    height: 24px;
+  }
+
+  .toggle-switch:before {
+    height: 16px;
+    width: 16px;
+    left: 4px;
+    bottom: 4px;
+  }
+
+  .toggle-checkbox:checked + .toggle-switch:before {
+    transform: translateX(16px);
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  .toggle {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .toggle-switch:before {
+    min-height: 20px;
+    min-width: 20px;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .toggle-switch {
+    border: 0.5px solid rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Dark theme adjustments */
+.dark-theme .toggle-switch {
+  background-color: #4b5563;
+}
+
+.dark-theme .toggle-switch:before {
+  background-color: #f8fafc;
+}
+
+/* Hover effects for desktop */
+@media (hover: hover) {
+  .toggle:hover {
+    transform: scale(1.05);
+  }
+
+  .toggle:hover .toggle-switch {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}
